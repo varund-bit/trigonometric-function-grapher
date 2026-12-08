@@ -64,11 +64,3 @@ Cotangent: 1 / tan(x)
 The calculated values are then mapped onto a two-dimensional character grid. Asterisks (*) represent plotted points, while the graph also includes X and Y axes and labels.
 
 Undefined values are handled separately to identify locations where the functions cannot be calculated.
-
-How to Run
-
-Requirements
-
-A C++ compiler (such as GCC or Clang)
-
-A terminal or command-line environment
